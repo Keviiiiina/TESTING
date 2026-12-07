@@ -24,6 +24,22 @@ SCORING_CONFIG = {
     "cache_size": 1000,
 }
 
+# Advanced scoring parameters
+SCORING_PARAMETERS = {
+    "gap_weight": 0.8,
+    "day_preference_weight": 1.2,
+    "time_window_weight": 1.0,
+    "variety_boost": 0.5,
+    "conflict_penalty": -2.0,
+}
+
+# Scoring cache settings
+CACHE_SETTINGS = {
+    "ttl_seconds": 3600,
+    "max_entries": 5000,
+    "compression_enabled": False,
+}
+
 """Extracts all time blocks from a schedule"""
 def _blocks(schedule):
     return [block for option in schedule.values() if option is not None
