@@ -10,6 +10,7 @@ DEFAULT_WEIGHTS = {
     "elective_variety": 1,
 }
 # Version 1.0
+# Test 5 update
 
 """Extracts all time blocks from a schedule"""
 def _blocks(schedule):
