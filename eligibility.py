@@ -6,6 +6,7 @@ DATA = Path(__file__).parent / "data"
 CODE_FROM_TEXT = re.compile(r"\b([A-Z]{4}) ?(\d{4})\b")
 GRADES = ["Fa", "D-", "D", "D+", "C-", "C", "C+", "B-", "B", "B+", "A-", "A", "A+"]
 NOT_PASSED = {"F", "FND", "WDN", "ABS", "DEF", "NR", "UNS", "AUD"}
+# Version 1.0
 # subjects that can't count as B.C.S. breadth electives (CS, math, engineering, etc.)
 NON_BREADTH = {"COMP", "CSEC", "DATA", "MATH", "STAT", "ECOR", "SYSC", "ELEC", "CIVE", "MECH", "AERO",
                "ENVE", "BIOM", "ARCH", "ARCC", "ARCN", "ARCU", "IDES", "IRM", "ITEC", "NET", "OSS", "PLT"}
