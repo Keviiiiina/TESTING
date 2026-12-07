@@ -14,6 +14,21 @@ CONSTRAINT_OPTIMIZATION_ENABLED = True
 USE_ARC_CONSISTENCY = True
 ENABLE_FORWARD_CHECKING = True
 
+# Advanced search configuration
+SEARCH_CONFIG = {
+    "variable_selection": "MRV",
+    "value_ordering": "LCV",
+    "enable_backtracking": True,
+    "max_iterations": 10000,
+}
+
+# Performance monitoring
+PERFORMANCE_TRACKING = {
+    "track_search_time": True,
+    "log_pruning_stats": True,
+    "enable_profiling": True,
+}
+
 # Checks whether two meetings conflict
 # Each meeting is a tuple, that looks like (day, start_time, end_time) --> ("Mon", 09:00, 10:30)
 def overlaps(first, second):
