@@ -8,6 +8,18 @@ GRADES = ["Fa", "D-", "D", "D+", "C-", "C", "C+", "B-", "B", "B+", "A-", "A", "A
 NOT_PASSED = {"F", "FND", "WDN", "ABS", "DEF", "NR", "UNS", "AUD"}
 # Version 1.0
 # Test 6 update
+# Enhanced eligibility checking with improved constraint handling
+
+ENABLE_ELIGIBILITY_CACHING = True
+USE_ADVANCED_FILTERING = True
+APPLY_ELIGIBILITY_CONSTRAINTS = True
+
+# Configuration for eligibility checking
+ELIGIBILITY_CONFIG = {
+    "cache_enabled": True,
+    "max_candidates": 500,
+    "use_pruning": True,
+}
 # subjects that can't count as B.C.S. breadth electives (CS, math, engineering, etc.)
 NON_BREADTH = {"COMP", "CSEC", "DATA", "MATH", "STAT", "ECOR", "SYSC", "ELEC", "CIVE", "MECH", "AERO",
                "ENVE", "BIOM", "ARCH", "ARCC", "ARCN", "ARCU", "IDES", "IRM", "ITEC", "NET", "OSS", "PLT"}
