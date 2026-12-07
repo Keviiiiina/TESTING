@@ -11,6 +11,18 @@ DEFAULT_WEIGHTS = {
 }
 # Version 1.0
 # Test 5 update
+# Enhanced scoring with improved heuristics
+
+ENABLE_ADVANCED_SCORING = True
+USE_PRIORITY_WEIGHTING = True
+APPLY_CONSTRAINT_PENALTIES = True
+
+# Configuration for scoring optimization
+SCORING_CONFIG = {
+    "enable_caching": True,
+    "use_memoization": True,
+    "cache_size": 1000,
+}
 
 """Extracts all time blocks from a schedule"""
 def _blocks(schedule):
