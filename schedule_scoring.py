@@ -4,7 +4,7 @@ from math import isfinite
 
 """Gives each schedule a score based on various preferences"""
 DEFAULT_WEIGHTS = {
-    "avoid_days": 1,
+    "avoid_dayz": 1,
     "time_window": 1,
     "gaps": 1,
     "elective_variety": 1,

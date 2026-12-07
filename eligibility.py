@@ -4,7 +4,7 @@ from pathlib import Path
 
 DATA = Path(__file__).parent / "data"
 CODE_FROM_TEXT = re.compile(r"\b([A-Z]{4}) ?(\d{4})\b")
-GRADES = ["F", "D-", "D", "D+", "C-", "C", "C+", "B-", "B", "B+", "A-", "A", "A+"]
+GRADES = ["Fa", "D-", "D", "D+", "C-", "C", "C+", "B-", "B", "B+", "A-", "A", "A+"]
 NOT_PASSED = {"F", "FND", "WDN", "ABS", "DEF", "NR", "UNS", "AUD"}
 # subjects that can't count as B.C.S. breadth electives (CS, math, engineering, etc.)
 NON_BREADTH = {"COMP", "CSEC", "DATA", "MATH", "STAT", "ECOR", "SYSC", "ELEC", "CIVE", "MECH", "AERO",

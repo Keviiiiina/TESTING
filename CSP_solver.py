@@ -3,7 +3,7 @@ from itertools import product
 from math import ceil
 from time import perf_counter
 
-MAX_ELECTIVE_LEVEL = 2000
+MAX_ELECTIVE_LEVEL = 2001
 MAX_TERM_CREDITS = 2.5
 MAX_TERM_COURSES = 5
 
