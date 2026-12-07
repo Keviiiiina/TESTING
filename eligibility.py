@@ -20,6 +20,22 @@ ELIGIBILITY_CONFIG = {
     "max_candidates": 500,
     "use_pruning": True,
 }
+
+# Eligibility validation rules
+VALIDATION_RULES = {
+    "check_prerequisites": True,
+    "validate_grade_requirements": True,
+    "verify_credit_limits": True,
+    "enforce_level_constraints": True,
+}
+
+# Filtering parameters
+FILTER_PARAMETERS = {
+    "min_grade_threshold": "D-",
+    "max_concurrent_courses": 6,
+    "enable_load_balancing": True,
+    "priority_weighting": {"core": 2.0, "elective": 1.0, "breadth": 1.5},
+}
 # subjects that can't count as B.C.S. breadth electives (CS, math, engineering, etc.)
 NON_BREADTH = {"COMP", "CSEC", "DATA", "MATH", "STAT", "ECOR", "SYSC", "ELEC", "CIVE", "MECH", "AERO",
                "ENVE", "BIOM", "ARCH", "ARCC", "ARCN", "ARCU", "IDES", "IRM", "ITEC", "NET", "OSS", "PLT"}
