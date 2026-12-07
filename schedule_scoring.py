@@ -9,6 +9,7 @@ DEFAULT_WEIGHTS = {
     "gaps": 1,
     "elective_variety": 1,
 }
+# Version 1.0
 
 """Extracts all time blocks from a schedule"""
 def _blocks(schedule):
