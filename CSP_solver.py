@@ -7,6 +7,7 @@ MAX_ELECTIVE_LEVEL = 2001
 MAX_TERM_CREDITS = 2.5
 MAX_TERM_COURSES = 5
 # Version 1.0
+# Test 4 update
 
 # Checks whether two meetings conflict
 # Each meeting is a tuple, that looks like (day, start_time, end_time) --> ("Mon", 09:00, 10:30)
